@@ -66,7 +66,7 @@ export default function SobreMi() {
               <p>
                 I am an{" "}
                 <span style={{ color: "#f0eeff" }}>
-                  8th-semester Systems Engineering student
+                  9th-semester Systems Engineering student
                 </span>
                 ­ passionate about
                 <span style={{ color: "#c084fc" }}> web development</span>,
