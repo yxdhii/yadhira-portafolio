@@ -108,7 +108,7 @@ export default function Hero() {
           
           <div className="flex flex-wrap gap-8 mt-16 justify-center lg:justify-start">
             {[
-              { num: '8°', label: 'Current Semester' },
+              { num: '9°', label: 'Current Semester' },
               { num: '3+', label: 'Technologies' },
               { num: '∞', label: 'Continuous Learning' },
             ].map((s) => (
